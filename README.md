@@ -1,2 +1,2 @@
 # Diablo2
-过滤器 will mod
+-mod Will -assettestmode 1
